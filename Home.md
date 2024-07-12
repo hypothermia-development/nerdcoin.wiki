@@ -1,25 +1,16 @@
 nerdcoin info
 
 
-Upgrades:
-
-Multiplier - multiplies nerdcoin gained at the processor stage - 1 through 10x for now
-
-More Threads - adds more threads to the nodes for better mining - max 5 threads
 
 
-setups:
+planned releases
 
-basic 
+beta - basic functionality 
 
-2 nodes - 1 processor - 1 front end 
+alpha - basic upgrades
 
-2N - 2P - 1FE
+v1 - first release (alpha but better)
 
-2n - 1p - 1p - 1FE
-
-complex
-
-6n - 3p - 2FE
-
-more coming soon
+v2 - more upgrades
+ 
+v3 - final
